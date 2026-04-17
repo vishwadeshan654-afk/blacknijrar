@@ -1,2 +1,1 @@
-# blacknijrar
-hello 
+# testminibot-rashu
